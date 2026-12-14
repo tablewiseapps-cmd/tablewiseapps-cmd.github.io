@@ -2,7 +2,7 @@ title: tablewise
 description: >-
   Pay-per-result data tools on Apify: website contacts, YouTube transcripts,
   hotel prices, tennis results and SEO metrics. Code examples and notes.
-url: "https://tablewiseapps-cmd.github.io"
+url: "https://tablewise.site"
 baseurl: ""
 theme: minima
 plugins:

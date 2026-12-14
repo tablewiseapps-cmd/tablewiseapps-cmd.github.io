@@ -3,12 +3,12 @@ layout: page
 title: Privacy
 ---
 
-**Last updated:** 26 November 2026
+**Last updated:** 14 December 2026
 
 This policy explains what personal data tablewise handles and why. It covers
 four things:
 
-1. this website, `tablewiseapps-cmd.github.io`;
+1. this website, `tablewise.site` (formerly `tablewiseapps-cmd.github.io`);
 2. the tablewise LinkedIn app, which we use only to publish our own posts;
 3. the tablewise tools (Actors) on the Apify platform.
 4. the tablewise video uploader, a private tool that uploads our own videos to the tablewise YouTube channel.
